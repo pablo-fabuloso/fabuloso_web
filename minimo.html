@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Fabuloso Games minimo">
+<meta name="keywords" content="minimo,fabuloso,games,ios,appstore,fabuloso games">
+<meta name="author" content="Fabuloso Games">
+<link rel="icon" type="image/png" href="./icon.png">
+<title>minimo</title>
+<style>
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 0 16px 40px;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+.color0 {
+	color: rgb(225, 169, 46);
+}
+
+.color1 {
+	color: rgb(78, 28, 159);
+}
+
+h1 {
+	font-size: clamp(48px, 12vw, 80px);
+	margin: 16px auto;
+}
+
+.centered {
+	max-width: 680px;
+	margin: 0 auto;
+	padding: 16px 0;
+	text-align: center;
+}
+
+.showcase {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 16px;
+}
+
+.showcase img {
+	width: 320px;
+	max-width: 100%;
+	display: block;
+}
+
+.info-columns {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	max-width: 440px;
+	margin: 0 auto;
+	gap: 16px;
+}
+
+.left {
+	text-align: left;
+}
+
+.right {
+	text-align: right;
+}
+
+a:link {
+	text-decoration: none;
+	font-weight: bold;
+	color: inherit;
+}
+
+a:visited {
+	text-decoration: none;
+	color: inherit;
+}
+
+a:hover {
+	text-decoration: none;
+	font-style: italic;
+	color: inherit;
+}
+
+a:active {
+	text-decoration: underline;
+	font-style: italic;
+	color: inherit;
+}
+
+.noitalic {
+	font-style: normal !important;
+}
+</style>
+</head>
+
+<body class="color0">
+	<h1 class="centered">
+		<a href="./press.html" class="noitalic">minimo</a>
+	</h1>
+
+	<div class="centered showcase">
+		<img id="preview-1" src="./images/cover_red.jpeg" width="320" alt="minimo cover artwork">
+		<img id="preview-2" src="./images/shot1.png" width="320" alt="minimo gameplay screenshot">
+	</div>
+	<script>
+		(function () {
+			if (Math.random() < 0.5) {
+				document.body.className = 'color1';
+				document.getElementById('preview-1').src = './images/cover_neon.jpeg';
+				document.getElementById('preview-2').src = './images/shot2.png';
+			}
+		})();
+	</script>
+
+	<div class="centered">
+		<a href="https://itunes.apple.com/app/minimo/id874858135" target="_blank" rel="noopener noreferrer"><img src="./images/Download.png" alt="Download on the App Store"></a>
+		<a href="https://play.google.com/store/apps/details?id=com.fabulosogames.minimo" target="_blank" rel="noopener noreferrer">
+			<img alt="Get it on Google Play" src="./images/en_generic_rgb_wo_45.png" style="margin-bottom: -2px;">
+		</a>
+	</div>
+
+	<div class="centered info-columns">
+		<div class="left">
+			<p><a href="mailto:contact@fabulosogames.com">contact@fabulosogames.com</a></p>
+			<a href="./press.html">Press Kit</a>
+		</div>
+		<div class="right">
+			<p>Music by <a href="https://caramuerto.bandcamp.com/" target="_blank" rel="noopener noreferrer">Caramuerto</a></p>
+			<a href="./press.html">Images</a>
+		</div>
+	</div>
+
+	<div class="centered">
+		<a href="https://twitter.com/FabulosoGames" target="_blank" rel="noopener noreferrer">@FabulosoGames</a>
+	</div>
+</body>
+</html>
